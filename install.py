@@ -9,14 +9,17 @@ import tempfile
 from datetime import datetime, timezone
 
 ROOT = Path(__file__).resolve().parent
-BLOCK = re.compile(rb"(?ms)^<!-- wzy-routing:begin v[12] -->\r?\n.*?^<!-- wzy-routing:end -->(?=\r?$)")
+BLOCK = re.compile(rb"(?ms)^<!-- wzy-routing:begin v[123] -->\r?\n.*?^<!-- wzy-routing:end -->(?=\r?$)")
 MARKER = b"<!-- wzy-routing:"
 NAMES = ("wzy-mode", "wzy-pstack")
 FILES = ("AGENTS.md", "skills/wzy-mode/SKILL.md", "skills/wzy-mode/agents/openai.yaml",
          "skills/wzy-mode/scripts/check_docx.py", "skills/wzy-mode/references/deliberate.md",
          "skills/wzy-pstack/SKILL.md", "skills/wzy-pstack/agents/openai.yaml",
          "skills/wzy-pstack/references/engineering.md", "skills/wzy-pstack/references/research.md",
-         "skills/wzy-pstack/references/verification.md")
+         "skills/wzy-pstack/references/verification.md",
+         "skills/wzy-mode/references/decisions.md",
+         "skills/wzy-mode/references/preferences.md",
+         "skills/wzy-mode/scripts/preferences.py")
 
 
 def digest(data):

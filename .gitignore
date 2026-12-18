@@ -8,3 +8,8 @@ output/
 proof/private/
 .codex/
 *.docx
+mode-router-data/
+mode-router-backups/
+*.sqlite*
+*.db
+*.db-*
