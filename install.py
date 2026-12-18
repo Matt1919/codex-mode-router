@@ -5,10 +5,12 @@ import json
 import os
 from pathlib import Path
 import re
+import sys
 import tempfile
 from datetime import datetime, timezone
 
 ROOT = Path(__file__).resolve().parent
+VERSION = "3.0.0"
 BLOCK = re.compile(rb"(?ms)^<!-- wzy-routing:begin v[123] -->\r?\n.*?^<!-- wzy-routing:end -->(?=\r?$)")
 MARKER = b"<!-- wzy-routing:"
 NAMES = ("wzy-mode", "wzy-pstack")
@@ -143,15 +145,27 @@ def restore_plan(home, backup):
 
 def main():
     p=argparse.ArgumentParser(description=__doc__)
+    p.add_argument("--version", action="version", version="Codex Mode Router Default " + VERSION)
     p.add_argument("--home", type=Path, default=Path(os.environ.get("CODEX_HOME") or Path.home()/".codex"))
     p.add_argument("--apply", action="store_true", help="Write listed files and create a backup")
     action=p.add_mutually_exclusive_group()
+    action.add_argument("--check", action="store_true",
+                        help="Check the installed block and skill files without writing")
     action.add_argument("--upgrade",action="store_true",help="Allow replacing an earlier managed version")
     action.add_argument("--restore", type=Path, help="Revert one install from the printed backup")
     args=p.parse_args()
+    if args.check and args.apply:
+        p.error("--check cannot be combined with --apply")
     home=args.home.expanduser().resolve()
-    old,new=(restore_plan(home,args.restore.resolve()) if args.restore else plan(home,args.upgrade))
+    old,new=(restore_plan(home,args.restore.resolve()) if args.restore
+             else plan(home,args.upgrade or args.check))
     changes=[n for n in FILES if old[n] != new[n]]
+    if args.check:
+        if changes:
+            print("Missing or different:", *changes, sep="\n  ", file=sys.stderr)
+            raise SystemExit(1)
+        print("OK: Default", VERSION, "routing block and skill files match.")
+        return
     if not changes:
         print("Already current.")
         return
@@ -165,4 +179,7 @@ def main():
 
 
 if __name__=="__main__":
-    main()
+    try:
+        main()
+    except (ValueError, OSError) as exc:
+        raise SystemExit("Installation stopped: " + str(exc)) from exc

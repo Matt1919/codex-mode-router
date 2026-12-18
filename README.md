@@ -1,10 +1,14 @@
-# Codex Mode Router
+# Codex Mode Router · Default v3.0.0
+
+**[下载通用版 ZIP · Download Default](https://github.com/Matt1919/codex-mode-router/releases/download/v3.0.0/codex-mode-router-default-v3.0.0.zip)** · [安装与排错 / Setup](docs/default.md) · [版本与校验值 / Release](https://github.com/Matt1919/codex-mode-router/releases/tag/v3.0.0) · [更新记录 / Changelog](CHANGELOG.md)
+
+解压后，在含 `install.py` 的文件夹打开终端。运行 `python install.py --apply`，再新开 Codex 聊天。直接说需求即可。Windows 可用 `py -3`，macOS 和 Linux 可用 `python3`。需要 Python 3.10+。
 
 **Ask naturally. Keep edits scoped. Carry your preferences across chats.**
 
 A small set of instructions and two skills for local Codex. Ask in plain language, or add a short Chinese or English prefix when you want to choose the behavior yourself. No daemon, extra model, or new API key. Includes a read-only checker for targeted Word edits.
 
-[中文使用指南](docs/zh.md) · [V2 vs V3 evidence](proof/v3/README.md) · [V1 vs V2 archive](proof/README.md) · [Automated checks](https://github.com/Matt1919/codex-mode-router/actions/workflows/verify.yml)
+[中文使用指南](docs/zh.md) · [V2 vs V3 evidence](https://github.com/Matt1919/codex-mode-router/blob/v3.0.0/proof/v3/README.md) · [V1 vs V2 archive](https://github.com/Matt1919/codex-mode-router/blob/v3.0.0/proof/README.md) · [Automated checks](https://github.com/Matt1919/codex-mode-router/actions/workflows/verify.yml)
 
 ## V3 in practice
 
@@ -12,7 +16,7 @@ The router looks at the requested outcome. “What could we do?” opens up opti
 
 Say “For my own study plans, always put practice before reading.” In a later chat, ask for a schedule. “Today I need to read first” overrides the default for one task. You can also ask what was saved, change a default, or have it forgotten. No tags are required.
 
-In [34 fresh CLI sessions](proof/v3/README.md), V2 and V3 both passed **8/8 standalone scenarios** and **3/3 exception checks**. Choices that needed a prior personal default went from **1/4 to 4/4** across two fictional users' workflows. This small test shows where the versions differed. It cannot establish a general accuracy gain.
+In [34 fresh CLI sessions](https://github.com/Matt1919/codex-mode-router/blob/v3.0.0/proof/v3/README.md), V2 and V3 both passed **8/8 standalone scenarios** and **3/3 exception checks**. Choices that needed a prior personal default went from **1/4 to 4/4** across two fictional workflows. This small test shows where the versions differed. It cannot establish a general accuracy gain.
 
 ## Same request, different result
 
@@ -27,16 +31,15 @@ For a mixed request like “Brainstorm two reasons to join this team, then repla
 
 ## Install
 
-Requires Python 3.10+ and a local Codex setup that loads personal `AGENTS.md`. The Python scripts use only the standard library.
+Requires Python 3.10+ and a local Codex setup that loads personal `AGENTS.md`. Extract the [Default ZIP](https://github.com/Matt1919/codex-mode-router/releases/download/v3.0.0/codex-mode-router-default-v3.0.0.zip) and open a terminal in the folder containing `install.py`. Python's standard library is sufficient. No Git checkout or extra dependency is needed to install.
 
 ```sh
-git clone https://github.com/Matt1919/codex-mode-router.git
-cd codex-mode-router
 python install.py
 python install.py --apply
+python install.py --check
 ```
 
-The first command after cloning previews the paths and hashes. The second writes a marked block in the Codex home and installs two skills. Start a new chat. The installer respects `CODEX_HOME` and supports `--home PATH`. It preserves instructions outside the marked block and stops for an override file, unrecognized markers or an unmanaged skill collision.
+The commands preview changes, install and verify the files. Start a new chat and try `[mode] Compare these two ideas. Give advice only.` The installer respects `CODEX_HOME` and supports `--home PATH`. It preserves instructions outside the marked block and stops for an override file, unrecognized markers or an unmanaged skill collision. Existing profiles and other skills stay in place. The two original skill identifiers are retained for upgrade compatibility.
 
 For an existing managed install, preview with `python install.py --upgrade` before adding `--apply`. The installer prints a backup path. Restore with `python install.py --restore "BACKUP_PATH"`, then add `--apply` after reviewing. Restore stops if the affected files have changed since installation. Keep backups private.
 
@@ -81,10 +84,15 @@ Keep the profile outside version control. It is **unencrypted** and relies on lo
 - [Technical work](skills/wzy-pstack/SKILL.md) covers code, troubleshooting, research and verification. Design inspiration came from [Pstack](https://github.com/poteto/plugins/tree/main/pstack). No Cursor plugin or external delegation is required.
 - [DOCX guard](skills/wzy-mode/scripts/check_docx.py) checks a narrow text-only editing contract.
 
-These are model instructions. They do not intercept tool calls or enforce filesystem permissions. Keep normal sandboxing and approvals. Results depend on the model, context and closer project instructions. The offline suite can check recorded outcomes without running a model.
+These are model instructions. They do not intercept tool calls or enforce filesystem permissions. Keep normal sandboxing and approvals. Results depend on the model, context and closer project instructions.
+
+## Rebuild and verify from source
+
+The [tagged source](https://github.com/Matt1919/codex-mode-router/tree/v3.0.0) includes the offline tests and both sets of experimental records. To reproduce the download, run the following in the source tree with a new output directory. Compare the resulting SHA-256 with the published checksum. No model calls are needed.
 
 ```sh
 python -B -m unittest discover -s tests -v
 python -B proof/verify.py
 python -B proof/v3/verify.py
+python -B build_default.py --out dist
 ```

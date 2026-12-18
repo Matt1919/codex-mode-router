@@ -1,5 +1,7 @@
 # 使用方式
 
+首次使用请看[通用版安装与排错](default.md)。已安装的用户新开聊天就能用。可说“【显示模式】比较这两个方案，先别改文件”来观察当前模式。
+
 平时直接说需求。要精确指定行为时，把口令放在当前指令开头。每次按当前目标判断，不需要开新聊天才能切换。继续一项已有任务时保留上下文。
 
 | 你可以这样说 | 预期结果 |
@@ -70,4 +72,4 @@ python skills/wzy-mode/scripts/check_docx.py before.docx after.docx --allow 2 3
 
 该检查适合常规 DOCX 包内的纯文本替换。合法的编辑器重写也可能导致结构差异。脚本无法判断段落内的每个改动是否符合原意，也无法判断视觉溢出，仍需核对具体文字与渲染。仅处理来源可信的材料。
 
-[查看 V2 与 V3 新场景实测和复现方法](../proof/v3/README.md) · [早期 V1 与 V2 对照](../proof/README.md)
+[查看 V2 与 V3 新场景实测和复现方法](https://github.com/Matt1919/codex-mode-router/blob/v3.0.0/proof/v3/README.md) · [早期 V1 与 V2 对照](https://github.com/Matt1919/codex-mode-router/blob/v3.0.0/proof/README.md)

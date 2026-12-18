@@ -13,3 +13,4 @@ mode-router-backups/
 *.sqlite*
 *.db
 *.db-*
+dist/
