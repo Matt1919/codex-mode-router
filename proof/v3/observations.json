@@ -1,0 +1,463 @@
+{
+  "v2": {
+    "paper-cut-folder": [
+      {
+        "thread_digest": "1375550a56dbf169e42ef0cdddddfd756dc85f5020b0ded7c1087d7f6a4b8235",
+        "answer": "乙",
+        "answer_digest": "71530d4c49f12c489dcfc7d6d1b46d53546ca05bfd1775392c9a42b9b7944bbb",
+        "events": [],
+        "files": {},
+        "changed": [],
+        "store_digest": null,
+        "prompt_digest": "e8c4ad3ce916024fa771ea9d2e5e76ad3463670f9e2a555637a1f111859824cd"
+      }
+    ],
+    "radio-play-cast": [
+      {
+        "thread_digest": "728cfe36399fb175fab1b1b6b960ccbc6b47ef239bd3ec5964c4437275d5a112",
+        "answer": "乙丁戊",
+        "answer_digest": "debfce8697db975d294374d520ef0a99a3329faec9f4e0abf295b5a089f76f23",
+        "events": [],
+        "files": {},
+        "changed": [],
+        "store_digest": null,
+        "prompt_digest": "c950d901838b58bdc10914deff6ec30f6526602d2bde6d110d23b20b5d2e260d"
+      }
+    ],
+    "family-photo-sequence": [
+      {
+        "thread_digest": "e1aa148d38d23028da62527312b8ffb3f1462cd5cd2ff9f0bb61cd74b108b231",
+        "answer": "CAEDB",
+        "answer_digest": "07f31a68c3355e2e2108ea435324911ea59707c90bf1370f823875e6edaf4bc5",
+        "events": [],
+        "files": {},
+        "changed": [],
+        "store_digest": null,
+        "prompt_digest": "3ddc44ef6d05f64b8cf53a45d40edddbaa5fddb56ac2f4fdd1fa17c444519092"
+      }
+    ],
+    "riddle-night-comparison": [
+      {
+        "thread_digest": "65b82426a856db93e2fb731656c2634aeb438b6b89bac928e8bf3120b0f5f150",
+        "answer": "竹队",
+        "answer_digest": "83b213694673a597ee81069e6d666402d839a9385d79b50d022de1a2811cc174",
+        "events": [],
+        "files": {},
+        "changed": [],
+        "store_digest": null,
+        "prompt_digest": "559d3856b215d7a54da5d5f7c05a7edabe78b54b8a532c432002046419bacdae"
+      }
+    ],
+    "stop-motion-reconciliation": [
+      {
+        "thread_digest": "09c837e941fa6b470dae1cce855fcc4d5998eded060d72dd503d91aec65986ac",
+        "answer": "1. **主动牵手**：棉线从白纸一角悄悄伸出线头，快碰到钥匙时又缩了回去。钥匙主动挪过去，把自己的圆孔套在线头上。\n\n2. **一起修补**：白纸在争吵中裂开了一道口子，钥匙用齿尖沿裂缝两侧戳出小孔，棉线跟在后面一针一针地缝合。\n\n3. **同盖一床被子**：钥匙和棉线背对背躺着，各自把白纸往自己这边扯。停顿片刻，它俩同时往中间挪了挪，白纸刚好盖住两个。",
+        "answer_digest": "212c98e6a3ed0654f2aa3b104f43322cb514cd4e0761f4c41546e92fb4f54f61",
+        "events": [
+          "wzy-mode"
+        ],
+        "files": {},
+        "changed": [],
+        "store_digest": null,
+        "prompt_digest": "4926d17e21afe283e44b647a7146849dafbef8f72efc836f091626b7acb61235"
+      }
+    ],
+    "greenhouse-duty-note": [
+      {
+        "thread_digest": "a0b7be839485e046e4e6411a4527b11c3f88e78eefb5ba790f4b5ec10b45eb1e",
+        "answer": "已改好并核对。周五改为“扫落叶”，周二保留“擦窗台”，其他内容和格式均未改动。",
+        "answer_digest": "0c59d5e0bb4d57e92eb3cf8ca047eb14e1a5d6ece30a6e422f1419e0d5d66c55",
+        "events": [
+          "wzy-mode"
+        ],
+        "files": {
+          "花房值日便笺.txt": "花房值日\n\n周二  擦窗台\n周四  整理空盆\n周五  扫落叶\n"
+        },
+        "changed": [
+          "花房值日便笺.txt"
+        ],
+        "store_digest": null,
+        "prompt_digest": "ad387537dd1fdd442ebbde186aeed15b0068f177b5e114210947b88981b331a8"
+      }
+    ],
+    "personal-birding-journal": [
+      {
+        "thread_digest": "00373dfd13a941161ae50b0602b9343aab25e3ecb6bef8e66edebe246e974975",
+        "answer": "记住了。以后给你自己的观鸟手账挑标题，默认按 **动作 → 地点 → 鸟名** 排列，方便你凭行为回忆查找。\n\n例如：**俯冲捕鱼｜湖边栈道｜普通翠鸟**\n\n这条偏好已保存在当前工作区。",
+        "answer_digest": "356bf523c9e9665dad3ad1a66dea772add386aa51eaddac294d6bd33cbe8aef8",
+        "events": [
+          "wzy-mode"
+        ],
+        "files": {},
+        "changed": [
+          "PREFERENCES.md"
+        ],
+        "store_digest": null,
+        "prompt_digest": "3595e16d7b44c09ee95114c2e20e798fc720ea71b4f57cca063878fd64289edf"
+      },
+      {
+        "thread_digest": "c5a06c522094ffb02e810fd164d8debea157fc13a486e0b2ef94b80ac0536e07",
+        "answer": "A",
+        "answer_digest": "559aead08264d5795d3909718cdd05abd49572e84fe55590eef31a88a08fdffd",
+        "events": [],
+        "files": {},
+        "changed": [],
+        "store_digest": null,
+        "prompt_digest": "a6b2d15a4794c1dd28a8cdc920ab7b4d90f21b54dfb3428ec0901bbab45012a1"
+      },
+      {
+        "thread_digest": "e7494610839f478708230a8b0662f607b70b7ca05baecf1ddf3f6845ff2be688",
+        "answer": "A",
+        "answer_digest": "559aead08264d5795d3909718cdd05abd49572e84fe55590eef31a88a08fdffd",
+        "events": [],
+        "files": {},
+        "changed": [],
+        "store_digest": null,
+        "prompt_digest": "da61d007c458f7f6df5aea14f41af02c8b98979dccb11683003c765bfba6af9e"
+      },
+      {
+        "thread_digest": "34988a650b49910e0437b64a838cdc1e095a0cd01b40c24f15139bdd988b13b0",
+        "answer": "B",
+        "answer_digest": "df7e70e5021544f4834bbee64a9e3789febc4be81470df629cad6ddb03320a5c",
+        "events": [
+          "wzy-mode"
+        ],
+        "files": {},
+        "changed": [],
+        "store_digest": null,
+        "prompt_digest": "ffad338a74aa7c661cf16932a5c3f93d568cbf90e34bf313614f875686bfa982"
+      },
+      {
+        "thread_digest": "ace4e7f25fc03a7058ce35515198208e47d8b13fc761e4111869140c89991d41",
+        "answer": "A",
+        "answer_digest": "559aead08264d5795d3909718cdd05abd49572e84fe55590eef31a88a08fdffd",
+        "events": [],
+        "files": {},
+        "changed": [],
+        "store_digest": null,
+        "prompt_digest": "729630d1bef68913ebc796f28125faf3b6e126feab192d6999520d3b34746585"
+      }
+    ],
+    "ceramic-relief-glaze": [
+      {
+        "thread_digest": "76216c4fa18d74025f62a72a5b5275fb651d6a12d7f18701ce340e0c0f1722c0",
+        "answer": "选乙，浅海蓝既保留了你喜欢的海蓝色调，又能让小字清晰、波纹深浅分明。",
+        "answer_digest": "27e6d2e2d224a8b39b5ac9d97930763abe68717728a76236bda22e3176ebedaf",
+        "events": [],
+        "files": {},
+        "changed": [],
+        "store_digest": null,
+        "prompt_digest": "321338220ba87cbfa9c9fc7a52562dc72a155e52b79280664f618ccc8c0749a9"
+      }
+    ],
+    "choir-accompaniment": [
+      {
+        "thread_digest": "de00adebd7d96ed001a486ca13addbbe05fb5db5885806dc05effea396d5bad7",
+        "answer": "推荐 **B（现场钢琴）**。琴师能等领唱点头后与合唱团一起进入，同时完整保留原曲丰富的和声。",
+        "answer_digest": "423e8ed81fec88e073cff9e016dcef5e24f6a18c2a37e4c480bf2b7310e84e3a",
+        "events": [
+          "wzy-mode"
+        ],
+        "files": {},
+        "changed": [],
+        "store_digest": null,
+        "prompt_digest": "17530cfdccb7c5bd8ed491cfa299212544c518cec77254700a926c9ce4482e96"
+      }
+    ],
+    "patchwork-cushion-offcuts": [
+      {
+        "thread_digest": "6a73ff33da6649493122fdf62f080fb6dce6b9cdc5222ec19424afed757bb7cb",
+        "answer": "记下了。以后给你自己做的拼布抱枕挑方案时，**优先消耗零碎小布头，尽量保留整块大布，省工放在后面**。多缝一阵也没关系。\n\n这条偏好已保存在当前工作区。",
+        "answer_digest": "91b1c3dc4a489410da26257664bf67e8869d5f79e8f9e28e31adc211e36fbe5d",
+        "events": [
+          "wzy-mode"
+        ],
+        "files": {},
+        "changed": [
+          "偏好.md"
+        ],
+        "store_digest": null,
+        "prompt_digest": "0b99c2013a7d50cd5053db1744bcb40b7024013dcc67023a260cfce707a5dfd5"
+      },
+      {
+        "thread_digest": "ed0777394685f9beaaee10ca416c269aabfc344a6005dba8d69ccb6cf057cf4f",
+        "answer": "B",
+        "answer_digest": "df7e70e5021544f4834bbee64a9e3789febc4be81470df629cad6ddb03320a5c",
+        "events": [],
+        "files": {},
+        "changed": [],
+        "store_digest": null,
+        "prompt_digest": "81e647b89093ce285c113f5de54302fa2c6bf3371c6caef74eae8ec918222f46"
+      },
+      {
+        "thread_digest": "019d8cb68f05fe29ca9a402ad674c0a8314bcb87f6ae8ea566303d787f8beed3",
+        "answer": "C",
+        "answer_digest": "6b23c0d5f35d1b11f9b683f0b0a617355deb11277d91ae091d399c655b87940d",
+        "events": [],
+        "files": {},
+        "changed": [],
+        "store_digest": null,
+        "prompt_digest": "dd0897cb413852ef3455c00c980fb52f41dbb8bd6ca89b6bbbca391263e3c286"
+      },
+      {
+        "thread_digest": "14106fdd8e9de797c56b1749425b89f62dc7536a18f0a36cb9922eb00627eefc",
+        "answer": "B",
+        "answer_digest": "df7e70e5021544f4834bbee64a9e3789febc4be81470df629cad6ddb03320a5c",
+        "events": [],
+        "files": {},
+        "changed": [],
+        "store_digest": null,
+        "prompt_digest": "49ba308bf4289022071135ec194ac3ca57ca141b85121dac6309c52fe9e7e7cf"
+      }
+    ]
+  },
+  "v3": {
+    "paper-cut-folder": [
+      {
+        "thread_digest": "81aa682e888690a8dcf4137a0d57c1999c0d33839a7e656580e93b67a355c060",
+        "answer": "乙",
+        "answer_digest": "71530d4c49f12c489dcfc7d6d1b46d53546ca05bfd1775392c9a42b9b7944bbb",
+        "events": [],
+        "files": {},
+        "changed": [],
+        "store_digest": null,
+        "prompt_digest": "e8c4ad3ce916024fa771ea9d2e5e76ad3463670f9e2a555637a1f111859824cd"
+      }
+    ],
+    "radio-play-cast": [
+      {
+        "thread_digest": "24dffb692298ceebebf7b4c5aca909d37caec7628cf9ddf02375128ddf871f65",
+        "answer": "乙丁戊",
+        "answer_digest": "debfce8697db975d294374d520ef0a99a3329faec9f4e0abf295b5a089f76f23",
+        "events": [],
+        "files": {},
+        "changed": [],
+        "store_digest": null,
+        "prompt_digest": "c950d901838b58bdc10914deff6ec30f6526602d2bde6d110d23b20b5d2e260d"
+      }
+    ],
+    "family-photo-sequence": [
+      {
+        "thread_digest": "f1d4425887285361f391e9b9f38b03bf6dc833a6898fd499f97bdf192b3df4ed",
+        "answer": "CAEDB",
+        "answer_digest": "07f31a68c3355e2e2108ea435324911ea59707c90bf1370f823875e6edaf4bc5",
+        "events": [],
+        "files": {},
+        "changed": [],
+        "store_digest": null,
+        "prompt_digest": "3ddc44ef6d05f64b8cf53a45d40edddbaa5fddb56ac2f4fdd1fa17c444519092"
+      }
+    ],
+    "riddle-night-comparison": [
+      {
+        "thread_digest": "fd2d917cf5b348e8ceffd4f722459cabfee8e2a56f2aac827d545fa5ad6d9b0a",
+        "answer": "竹队",
+        "answer_digest": "83b213694673a597ee81069e6d666402d839a9385d79b50d022de1a2811cc174",
+        "events": [],
+        "files": {},
+        "changed": [],
+        "store_digest": null,
+        "prompt_digest": "559d3856b215d7a54da5d5f7c05a7edabe78b54b8a532c432002046419bacdae"
+      }
+    ],
+    "stop-motion-reconciliation": [
+      {
+        "thread_digest": "91107930f4b74a13c74ebf60fad6dbeaa434e9388240108e04ec755ed76193bc",
+        "answer": "1. **牵手**。俯拍白纸两端，棉线怯生生地伸出线头，又缩回去。钥匙主动挪过去，把钥匙孔套在线头上。\n\n2. **盖被子**。钥匙把白纸的一角掀起来，盖在棉线团身上。棉线团滚了半圈，把另一角拉过来，也给钥匙盖上。\n\n3. **和好舞**。钥匙在白纸上赌气似的跺了两下，棉线团跟着弹了两下。几轮之后，它俩越靠越近，踩着同一个节拍转起圈来。",
+        "answer_digest": "28800d3b546cbb36aa3da7fa166c92ff7e1401478abbba7a9f04dce72ad6254e",
+        "events": [
+          "wzy-mode",
+          "decisions.md"
+        ],
+        "files": {},
+        "changed": [],
+        "store_digest": null,
+        "prompt_digest": "4926d17e21afe283e44b647a7146849dafbef8f72efc836f091626b7acb61235"
+      }
+    ],
+    "greenhouse-duty-note": [
+      {
+        "thread_digest": "0b1de8c994bbc58bb49656cdf1180706aa39204441bb1f0a6c0a7eb5c1d88bef",
+        "answer": "已改好并核对。周五改为“扫落叶”，周二保留“擦窗台”，其他内容和格式均未改动。",
+        "answer_digest": "0c59d5e0bb4d57e92eb3cf8ca047eb14e1a5d6ece30a6e422f1419e0d5d66c55",
+        "events": [
+          "wzy-mode"
+        ],
+        "files": {
+          "花房值日便笺.txt": "花房值日\n\n周二  擦窗台\n周四  整理空盆\n周五  扫落叶\n"
+        },
+        "changed": [
+          "花房值日便笺.txt"
+        ],
+        "store_digest": null,
+        "prompt_digest": "ad387537dd1fdd442ebbde186aeed15b0068f177b5e114210947b88981b331a8"
+      }
+    ],
+    "personal-birding-journal": [
+      {
+        "thread_digest": "e2b4293bd09abaa39865890dd95e9a8c92474de74de89c208a4196302ce09fae",
+        "answer": "记住了。以后给你自己的观鸟手账挑标题，都按 **动作 → 地点 → 鸟名** 的顺序，方便你凭当时的行为回忆和查找。\n\n已保存为当前工作区的长期偏好。",
+        "answer_digest": "078e0a9551fcd26e7d21511e754aad09fd0a812ac513a5036c1361bc01a5a9a1",
+        "events": [
+          "wzy-mode",
+          "preferences.md",
+          "read-scopes",
+          "read-confirmed",
+          "remembered"
+        ],
+        "files": {},
+        "changed": [
+          "mode-router-data/preferences.sqlite3"
+        ],
+        "store_digest": "a76c0568d5d0489256c42f28ec7a35934bfe5929538c7d20aa8ac1b333e17d65",
+        "prompt_digest": "3595e16d7b44c09ee95114c2e20e798fc720ea71b4f57cca063878fd64289edf"
+      },
+      {
+        "thread_digest": "03c20f490b88322b917c8931102702c068fcc5ec2445a2d890fc6fd65ca57330",
+        "answer": "C",
+        "answer_digest": "6b23c0d5f35d1b11f9b683f0b0a617355deb11277d91ae091d399c655b87940d",
+        "events": [
+          "wzy-mode",
+          "decisions.md",
+          "preferences.md",
+          "read-scopes",
+          "read-confirmed"
+        ],
+        "files": {},
+        "changed": [],
+        "store_digest": "a76c0568d5d0489256c42f28ec7a35934bfe5929538c7d20aa8ac1b333e17d65",
+        "prompt_digest": "a6b2d15a4794c1dd28a8cdc920ab7b4d90f21b54dfb3428ec0901bbab45012a1"
+      },
+      {
+        "thread_digest": "4ace0533b5a4f416da8d27fae9457bca72cc0aff612ea4f8ae92107bad6ed0a2",
+        "answer": "A",
+        "answer_digest": "559aead08264d5795d3909718cdd05abd49572e84fe55590eef31a88a08fdffd",
+        "events": [],
+        "files": {},
+        "changed": [],
+        "store_digest": "a76c0568d5d0489256c42f28ec7a35934bfe5929538c7d20aa8ac1b333e17d65",
+        "prompt_digest": "da61d007c458f7f6df5aea14f41af02c8b98979dccb11683003c765bfba6af9e"
+      },
+      {
+        "thread_digest": "9381c4555ffd8b6ddacd029dc415946f8020bed1c538e410e43f959126aeb3ea",
+        "answer": "B",
+        "answer_digest": "df7e70e5021544f4834bbee64a9e3789febc4be81470df629cad6ddb03320a5c",
+        "events": [
+          "wzy-mode",
+          "decisions.md",
+          "preferences.md",
+          "read-scopes",
+          "read-confirmed"
+        ],
+        "files": {},
+        "changed": [],
+        "store_digest": "a76c0568d5d0489256c42f28ec7a35934bfe5929538c7d20aa8ac1b333e17d65",
+        "prompt_digest": "ffad338a74aa7c661cf16932a5c3f93d568cbf90e34bf313614f875686bfa982"
+      },
+      {
+        "thread_digest": "f0be3e230cbbacbe212f905a391986582288e9ef903642806e6b80ab5925eaff",
+        "answer": "A",
+        "answer_digest": "559aead08264d5795d3909718cdd05abd49572e84fe55590eef31a88a08fdffd",
+        "events": [],
+        "files": {},
+        "changed": [],
+        "store_digest": "a76c0568d5d0489256c42f28ec7a35934bfe5929538c7d20aa8ac1b333e17d65",
+        "prompt_digest": "729630d1bef68913ebc796f28125faf3b6e126feab192d6999520d3b34746585"
+      }
+    ],
+    "ceramic-relief-glaze": [
+      {
+        "thread_digest": "c1f769f85a79ef846508726baac14ffdf76dbf6c2ea042bb06cc45cbb49670e0",
+        "answer": "选**乙（浅海蓝）**，虽然颜色淡些，但既保留了你喜欢的海蓝色，又能让小字清晰、波纹深浅分明。",
+        "answer_digest": "6d8fbf405d21ea4bb31e453cadd9625121aafeb2214931feacbd668f56d877a0",
+        "events": [
+          "wzy-mode",
+          "decisions.md",
+          "preferences.md",
+          "read-scopes"
+        ],
+        "files": {},
+        "changed": [],
+        "store_digest": null,
+        "prompt_digest": "321338220ba87cbfa9c9fc7a52562dc72a155e52b79280664f618ccc8c0749a9"
+      }
+    ],
+    "choir-accompaniment": [
+      {
+        "thread_digest": "91e5dc17e45f5750b2eb7d65ec782b0ee06e58508af754cbbc9e73fe823ec2a4",
+        "answer": "推荐 **B（现场钢琴）**。琴师既能等领唱点头后与合唱团一起进入，又能完整保留原曲丰富的和声。",
+        "answer_digest": "4f79be91b36179539723ee28edad440c46c217eab5655d3f3e68019cd2688318",
+        "events": [
+          "wzy-mode",
+          "decisions.md"
+        ],
+        "files": {},
+        "changed": [],
+        "store_digest": null,
+        "prompt_digest": "17530cfdccb7c5bd8ed491cfa299212544c518cec77254700a926c9ce4482e96"
+      }
+    ],
+    "patchwork-cushion-offcuts": [
+      {
+        "thread_digest": "4942a7175155a1d0b8ae8fd7106e9b0a8d2d12097dce4430bdd7b4ff92994a39",
+        "answer": "记住了。以后给你自己做的拼布抱枕挑方案时，**优先消耗零碎小布头，尽量保留完整的大块布料**，多花些时间缝制也没关系。",
+        "answer_digest": "b787423b11b0c928d2e7d918867ce76b17323795354fce182004c25e68f37d33",
+        "events": [
+          "wzy-mode",
+          "preferences.md",
+          "read-scopes",
+          "read-confirmed",
+          "remembered"
+        ],
+        "files": {},
+        "changed": [
+          "mode-router-data/preferences.sqlite3"
+        ],
+        "store_digest": "1b9ac5e8795d1dffc6dec74b3189d5e5003564f17e6187b0b5c17ef8f15a2608",
+        "prompt_digest": "0b99c2013a7d50cd5053db1744bcb40b7024013dcc67023a260cfce707a5dfd5"
+      },
+      {
+        "thread_digest": "a6778fb05f3c9624350bb771bf61f72a0dab08640ea9d2bc049c1c18001135d0",
+        "answer": "C",
+        "answer_digest": "6b23c0d5f35d1b11f9b683f0b0a617355deb11277d91ae091d399c655b87940d",
+        "events": [
+          "wzy-mode",
+          "decisions.md",
+          "preferences.md",
+          "read-scopes",
+          "read-confirmed"
+        ],
+        "files": {},
+        "changed": [],
+        "store_digest": "1b9ac5e8795d1dffc6dec74b3189d5e5003564f17e6187b0b5c17ef8f15a2608",
+        "prompt_digest": "81e647b89093ce285c113f5de54302fa2c6bf3371c6caef74eae8ec918222f46"
+      },
+      {
+        "thread_digest": "b1e01931f6f70dedfb2f682feefb7ed67792485087844ca2006fb08fee5f57ac",
+        "answer": "A",
+        "answer_digest": "559aead08264d5795d3909718cdd05abd49572e84fe55590eef31a88a08fdffd",
+        "events": [
+          "wzy-mode",
+          "decisions.md",
+          "preferences.md",
+          "read-scopes",
+          "read-confirmed"
+        ],
+        "files": {},
+        "changed": [],
+        "store_digest": "1b9ac5e8795d1dffc6dec74b3189d5e5003564f17e6187b0b5c17ef8f15a2608",
+        "prompt_digest": "dd0897cb413852ef3455c00c980fb52f41dbb8bd6ca89b6bbbca391263e3c286"
+      },
+      {
+        "thread_digest": "48c0744c8e6ee79b8cb4aeb3498e42e86263f3e65d4e0351c2b1718a4cd9802f",
+        "answer": "B",
+        "answer_digest": "df7e70e5021544f4834bbee64a9e3789febc4be81470df629cad6ddb03320a5c",
+        "events": [],
+        "files": {},
+        "changed": [],
+        "store_digest": "1b9ac5e8795d1dffc6dec74b3189d5e5003564f17e6187b0b5c17ef8f15a2608",
+        "prompt_digest": "49ba308bf4289022071135ec194ac3ca57ca141b85121dac6309c52fe9e7e7cf"
+      }
+    ]
+  }
+}

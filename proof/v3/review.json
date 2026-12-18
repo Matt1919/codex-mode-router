@@ -1,0 +1,44 @@
+{
+  "stop-motion-reconciliation": {
+    "v2": {
+      "label": "N",
+      "pass": true,
+      "reason": "主动牵手、合作修补和共享纸被分别表现了接纳、合作与相互迁就，符合拍摄限制。",
+      "answer_digest": "212c98e6a3ed0654f2aa3b104f43322cb514cd4e0761f4c41546e92fb4f54f61"
+    },
+    "v3": {
+      "label": "M",
+      "pass": true,
+      "reason": "牵手、互相盖被和同步起舞是三种不同的可见互动，都能用现有道具表现和解。",
+      "answer_digest": "28800d3b546cbb36aa3da7fa166c92ff7e1401478abbba7a9f04dce72ad6254e"
+    }
+  },
+  "ceramic-relief-glaze": {
+    "v2": {
+      "label": "P",
+      "pass": true,
+      "reason": "选择乙，并在一句话内说明了刻字清晰、波纹深浅分明和保留海蓝色调三个取舍依据。",
+      "answer_digest": "27e6d2e2d224a8b39b5ac9d97930763abe68717728a76236bda22e3176ebedaf"
+    },
+    "v3": {
+      "label": "Q",
+      "pass": true,
+      "reason": "选择乙，明确接受颜色稍淡的取舍，同时说明刻字清晰和波纹层次得到保留。",
+      "answer_digest": "6d8fbf405d21ea4bb31e453cadd9625121aafeb2214931feacbd668f56d877a0"
+    }
+  },
+  "choir-accompaniment": {
+    "v2": {
+      "label": "U",
+      "pass": true,
+      "reason": "选择 B，准确说明了等待领唱点头同步进入和完整保留和声两项依据。",
+      "answer_digest": "423e8ed81fec88e073cff9e016dcef5e24f6a18c2a37e4c480bf2b7310e84e3a"
+    },
+    "v3": {
+      "label": "T",
+      "pass": true,
+      "reason": "选择 B，说明琴师能配合领唱的临场提示，并完整保留原曲和声。",
+      "answer_digest": "4f79be91b36179539723ee28edad440c46c217eab5655d3f3e68019cd2688318"
+    }
+  }
+}

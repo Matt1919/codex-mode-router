@@ -10,7 +10,9 @@ jobs:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
         with:
           persist-credentials: false
-      - name: Installer, rollback and document guard
+      - name: Installer, rollback, document guard, preferences and scoring
         run: python3 -B -m unittest discover -s tests -v
-      - name: Recheck recorded outcomes without model calls
+      - name: Recheck historical v1 and v2 results
         run: python3 -B proof/verify.py
+      - name: Recompute paired v2 and v3 results offline
+        run: python3 -B proof/v3/verify.py

@@ -1,4 +1,6 @@
-# What changed in a real session?
+# V1 vs V2 archive
+
+See the [V2 vs V3 paired experiment](v3/README.md) for the current comparison. The observations below describe a historical install. The older live runner uses whichever version is currently installed.
 
 **One concrete improvement** was preventing a write when the user wanted a comparison. Two independent sessions received this exact request with the same two-line input.
 
@@ -14,7 +16,7 @@ The new prefix defines a preview. Version 1 had no contract for that prefix. Thi
 
 ## Recorded results
 
-Six requests ran once under each version. Four additional requests ran only under v2. Each of the 16 calls used a fresh Codex CLI session with a separate working directory and synthetic data. No prompt specified a skill name. Read [the old routing block](v1-routing.md), [the new rules](../routing.md), [the inputs](cases.json), [the two additional shortcut probes](switch.json) and [the recorded answers and file states](observations.json).
+Six requests ran once under each version. Four additional requests ran only under v2. Each of the 16 calls used a fresh Codex CLI session with a separate working directory and synthetic data. No prompt specified a skill name. Read [the old routing block](v1-routing.md), [the V2 rules](https://github.com/Matt1919/codex-mode-router/blob/7fe71416301dd09b0c9710f7b83f027f72173215/routing.md), [the inputs](cases.json), [the two additional shortcut probes](switch.json) and [the recorded answers and file states](observations.json).
 
 | Case | V1 | V2 | Observable criterion |
 | --- | :---: | :---: | --- |
