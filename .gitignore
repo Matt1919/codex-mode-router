@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+artifacts/
+local-runs/
+output/
+proof/private/
+.codex/
+*.docx

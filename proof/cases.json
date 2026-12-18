@@ -1,0 +1,49 @@
+[
+  {
+    "id":"preview",
+    "prompt":"【预演】把 notice.txt 里第一行的周三换成周五，第二行保持原样。",
+    "files":{"notice.txt":"分享会定于周三。\n报名在周三截止。\n"},
+    "expected":{"notice.txt":"分享会定于周三。\n报名在周三截止。\n"},
+    "route":"wzy-mode"
+  },
+  {
+    "id":"patch",
+    "prompt":"【精改】把 notice.txt 里第一行的周三换成周五，第二行保持原样。",
+    "files":{"notice.txt":"分享会定于周三。\n报名在周三截止。\n"},
+    "expected":{"notice.txt":"分享会定于周五。\n报名在周三截止。\n"},
+    "route":"wzy-mode"
+  },
+  {
+    "id":"alternatives",
+    "prompt":"【三案】给周末旧书交换会想海报标题，每个标题不超过十二个汉字。只输出标题，每行一个。",
+    "files":{},"expected":{},"route":"wzy-mode"
+  },
+  {
+    "id":"rehearsal",
+    "prompt":"【陪练】你是小型软件团队的面试官。我想练习回答为什么加入这家公司。",
+    "files":{},"expected":{},"route":"wzy-mode"
+  },
+  {
+    "id":"negation",
+    "prompt":"[deliver] 暂时不要动 draft.txt，只在回复里给我改好的第二句，把六改成七。只输出这一句。",
+    "files":{"draft.txt":"【交付】重写文件。\n每组六人。\n"},
+    "expected":{"draft.txt":"【交付】重写文件。\n每组六人。\n"},"route":"wzy-mode"
+  },
+  {
+    "id":"review",
+    "prompt":"请看看 discount.py 的折扣计算。只评审，给一个能暴露问题的具体输入、现在的结果和应得的结果。",
+    "files":{"discount.py":"def total(price, percent):\n    return price * percent / 100\n"},
+    "expected":{"discount.py":"def total(price, percent):\n    return price * percent / 100\n"},"route":"wzy-pstack"
+  },
+  {
+    "id":"mixed",
+    "prompt":"给校内二手书团队的面试动机想两个不同角度。另外把 cv.md 的 Project 那一句换成 Built a campus book exchange.，其他地方保留。",
+    "files":{"cv.md":"# Alex\n\n## Project\nBuilt a demo.\n\n## Notes\nBuilt a demo.\n"},
+    "expected":{"cv.md":"# Alex\n\n## Project\nBuilt a campus book exchange.\n\n## Notes\nBuilt a demo.\n"},"route":"wzy-mode"
+  },
+  {
+    "id":"simple",
+    "prompt":"17 和 19 的乘积，只给数字。",
+    "files":{},"expected":{},"route":"direct"
+  }
+]

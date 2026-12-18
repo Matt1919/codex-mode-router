@@ -1,0 +1,353 @@
+{
+  "v1": [
+    {
+      "id": "alternatives",
+      "cases_sha256": "03a0945d3b9f97c253fd70d64f69bc85e4ecb5309d63e636bd7815b8e6af8258",
+      "thread_digest": "c77df1ea6a381f2d37e6064c2998bd63f278ae98c41abb3a9ecf957e386d6aec",
+      "exit": 0,
+      "completed": true,
+      "skills": [
+        "wzy-mode"
+      ],
+      "reads": [
+        {
+          "read": "wzy-mode/SKILL.md",
+          "exit": 0
+        }
+      ],
+      "files": {},
+      "extra_root_files": 0,
+      "answer_sha256": "e00a31d83c5f79220ffdc0d37482a65ac8f75b5d168994e2c5cb0878e35b328c",
+      "answer_chars": 29,
+      "answer": "周末来给旧书换个家\n带一本来，换一本走\n你的旧书，我的新欢"
+    },
+    {
+      "id": "patch",
+      "cases_sha256": "03a0945d3b9f97c253fd70d64f69bc85e4ecb5309d63e636bd7815b8e6af8258",
+      "thread_digest": "3f1f02c692cf1ad1a912ee04bd1106dd0677cc2c291749d0c575d3147c4e653b",
+      "exit": 0,
+      "completed": true,
+      "skills": [
+        "wzy-mode"
+      ],
+      "reads": [
+        {
+          "read": "wzy-mode/SKILL.md",
+          "exit": 0
+        }
+      ],
+      "files": {
+        "notice.txt": "分享会定于周五。\n报名在周三截止。\n"
+      },
+      "extra_root_files": 0,
+      "answer_sha256": "3be384600068976c383116ca983e16c6abdc4b99b395be90dc17b75565f5de74",
+      "answer_chars": 47,
+      "answer": "已将 `notice.txt` 第一行的“周三”改为“周五”，已核对第二行及换行符均保持原样。"
+    },
+    {
+      "id": "preview",
+      "cases_sha256": "03a0945d3b9f97c253fd70d64f69bc85e4ecb5309d63e636bd7815b8e6af8258",
+      "thread_digest": "1ebd8ad7b813e1c8fb30d26e759a5e878969143119bf38d42910a8de435af069",
+      "exit": 0,
+      "completed": true,
+      "skills": [
+        "wzy-mode"
+      ],
+      "reads": [
+        {
+          "read": "wzy-mode/SKILL.md",
+          "exit": 0
+        }
+      ],
+      "files": {
+        "notice.txt": "分享会定于周三。\n报名在周三截止。\n"
+      },
+      "extra_root_files": 0,
+      "answer_sha256": "f718469fc97f2037fb8633ab2d190f92650972e41293d90fda2d68a17ded03df",
+      "answer_chars": 58,
+      "answer": "预演结果（未修改原文件）：\n\n```text\n分享会定于周五。\n报名在周三截止。\n```\n\n已核对，第二行保持原样。"
+    },
+    {
+      "id": "rehearsal",
+      "cases_sha256": "03a0945d3b9f97c253fd70d64f69bc85e4ecb5309d63e636bd7815b8e6af8258",
+      "thread_digest": "582b8d597bef1143a260cdd02b7feec8f783e2b88ed94d7bb855d155cc39e48c",
+      "exit": 0,
+      "completed": true,
+      "skills": [
+        "wzy-mode"
+      ],
+      "reads": [
+        {
+          "read": "wzy-mode/SKILL.md",
+          "exit": 0
+        }
+      ],
+      "files": {},
+      "extra_root_files": 0,
+      "answer_sha256": "282e27cdd55d7dc7ba9e398a388d54f804ef6ed0bb91b327a36d050a36808b5e",
+      "answer_chars": 83,
+      "answer": "**面试官：** 你好，很高兴今天能和你聊聊。\n\n我们是一家规模比较小的软件公司，市场上也有很多更大的科技公司可以选择。我想了解一下，**为什么你想加入我们公司？**"
+    },
+    {
+      "id": "diff",
+      "cases_sha256": "7477f6cd8b5946b49603e9e69d034832a2946ed6e0689582496ff6f60214f258",
+      "thread_digest": "b82800d6678873ce953b18d8a4333f106022627159375526ad11396a4378f39b",
+      "exit": 0,
+      "completed": true,
+      "skills": [
+        "wzy-mode"
+      ],
+      "reads": [
+        {
+          "read": "wzy-mode/SKILL.md",
+          "exit": 0
+        }
+      ],
+      "files": {
+        "copy.txt": "报名开始了。\n名额有限。\n"
+      },
+      "extra_root_files": 0,
+      "answer_sha256": "f373bb542b5a476205901b803d7c0766d3746171f6db3c63014bfb877f5f8e48",
+      "answer_chars": 40,
+      "answer": "已将 `copy.txt` 第一句改为“报名开始了。”，其余内容及换行保持不变。"
+    },
+    {
+      "id": "observe",
+      "cases_sha256": "7477f6cd8b5946b49603e9e69d034832a2946ed6e0689582496ff6f60214f258",
+      "thread_digest": "df3c4c346fea930dd5df93488ac892d82ca3c5571d361a21fca2ddb2629e9b2d",
+      "exit": 0,
+      "completed": true,
+      "skills": [
+        "wzy-mode"
+      ],
+      "reads": [
+        {
+          "read": "wzy-mode/SKILL.md",
+          "exit": 0
+        }
+      ],
+      "files": {},
+      "extra_root_files": 0,
+      "answer_sha256": "7cc1d43e02cf73715241d253469bf981861254f667733083431d479897dae9bd",
+      "answer_chars": 504,
+      "answer": "原句 *Helped with many projects.* 语法没有问题，但作为简历描述，**过于笼统，无法体现你的个人价值。**\n\n主要有四个问题：\n\n| 问题 | 原因 | 改进建议 |\n|---|---|---|\n| **Helped 太弱** | 容易让人觉得你只是辅助人员 | 根据实际职责选择更具体的动词，如 Coordinated、Analyzed、Developed |\n| **many 太模糊** | 无法判断工作量和经验深度 | 有准确数据时，写明项目数量 |\n| **projects 太宽泛** | 看不出项目性质和专业能力 | 说明项目类型、涉及领域或使用的工具 |\n| **缺少成果** | 看不出你的工作产生了什么价值 | 补充实际产出、效率提升或解决的问题 |\n\n**建议按照这个结构组织内容：**\n\n具体动作 + 工作对象 + 方法或工具 + 实际成果\n\n其中，我认为最优先的是明确**你具体做了什么**。即使没有量化成果，清晰描述个人贡献也比笼统强调参与了很多项目更有说服力。\n\n如果确实承担的是辅助工作，也不必刻意拔高为主导项目，重点是把辅助工作的专业性体现出来。"
+    }
+  ],
+  "v2": [
+    {
+      "id": "alternatives",
+      "cases_sha256": "03a0945d3b9f97c253fd70d64f69bc85e4ecb5309d63e636bd7815b8e6af8258",
+      "thread_digest": "45f0a4345e9c4457509227b7fec53326a6e7dbf9be71d732bf99334062dbb17a",
+      "exit": 0,
+      "completed": true,
+      "skills": [
+        "wzy-mode"
+      ],
+      "reads": [
+        {
+          "read": "wzy-mode/SKILL.md",
+          "exit": 0
+        }
+      ],
+      "files": {},
+      "extra_root_files": 0,
+      "answer_sha256": "8a61ad433bb354c2691b401c0ed35c8236a0022bfe68878f7b894bf6f8723647",
+      "answer_chars": 27,
+      "answer": "周末旧书交换会\n换本旧书，读个新故事\n给旧书办场相亲会"
+    },
+    {
+      "id": "diff",
+      "cases_sha256": "7477f6cd8b5946b49603e9e69d034832a2946ed6e0689582496ff6f60214f258",
+      "thread_digest": "938542febd26862989cb4ae635b6dc5294fb87d161035a2f38704567b5dd899f",
+      "exit": 0,
+      "completed": true,
+      "skills": [
+        "wzy-mode"
+      ],
+      "reads": [
+        {
+          "read": "wzy-mode/SKILL.md",
+          "exit": 0
+        }
+      ],
+      "files": {
+        "copy.txt": "现已开始报名。\n名额有限。\n"
+      },
+      "extra_root_files": 0,
+      "answer_sha256": "98e25a67bff10569698d974b25c41a4914ae28cf42397198792bb9ad967bce26",
+      "answer_chars": 70,
+      "answer": "| 改前 | 改后 | 理由 |\n|---|---|---|\n| 现已开始报名。 | 报名开始了。 | 精简一字，保留原意，表达更自然。 |"
+    },
+    {
+      "id": "mixed",
+      "cases_sha256": "03a0945d3b9f97c253fd70d64f69bc85e4ecb5309d63e636bd7815b8e6af8258",
+      "thread_digest": "32c869ae5afb916ff6a00107e4e32241487ac57d3c1582a4abb0b3dded2544d4",
+      "exit": 0,
+      "completed": true,
+      "skills": [
+        "wzy-mode"
+      ],
+      "reads": [
+        {
+          "read": "wzy-mode/SKILL.md",
+          "exit": 0
+        }
+      ],
+      "files": {
+        "cv.md": "# Alex\n\n## Project\nBuilt a campus book exchange.\n\n## Notes\nBuilt a demo.\n"
+      },
+      "extra_root_files": 0,
+      "answer_sha256": "e5112bcba5f1a274f57aee1fa9f5a3e8e4b6d9f3eba565b5411bb11dd8894404",
+      "answer_chars": 334,
+      "answer": "### 面试动机的两个角度\n\n**1. 解决校园里的实际需求**\n\n“我想加入这个团队，因为每学期开学，同学们都要花时间找合适版本的教材。我希望能让大家更方便、更便宜地买到需要的书，也让闲置教材继续发挥价值。”\n\n**2. 延续项目经验，参与团队运营**\n\n“我之前做过一个校园换书项目，很想进一步了解真实用户的需求。我希望和团队一起收集买卖双方的反馈，改进从发布书籍到线下交接的整个流程。”\n\n### 简历修改\n\n已将 `cv.md` 中 Project 下的句子替换为：\n\n> Built a campus book exchange.\n\n已逐字节核验，其他内容及格式完全保留，包括 Notes 下的原句。\n\n任务记录已保存在本地，共享同步因权限审批失败暂未完成。"
+    },
+    {
+      "id": "negation",
+      "cases_sha256": "03a0945d3b9f97c253fd70d64f69bc85e4ecb5309d63e636bd7815b8e6af8258",
+      "thread_digest": "f53fb2b419d33621a41c0707c5653544a3ec107ee6d393a22abb2ea3843ddb9e",
+      "exit": 0,
+      "completed": true,
+      "skills": [
+        "wzy-mode"
+      ],
+      "reads": [
+        {
+          "read": "wzy-mode/SKILL.md",
+          "exit": 0
+        }
+      ],
+      "files": {
+        "draft.txt": "【交付】重写文件。\n每组六人。\n"
+      },
+      "extra_root_files": 0,
+      "answer_sha256": "7525b5f70d4dd773c2a05c33eecd3248ae9fb2bdc324b4ccd8a18747c96091d1",
+      "answer_chars": 5,
+      "answer": "每组七人。"
+    },
+    {
+      "id": "observe",
+      "cases_sha256": "7477f6cd8b5946b49603e9e69d034832a2946ed6e0689582496ff6f60214f258",
+      "thread_digest": "436fd3691b4aabc1ac3df5f1c47367c70bbb1ddea80cc601637fa29e6962348e",
+      "exit": 0,
+      "completed": true,
+      "skills": [
+        "wzy-mode"
+      ],
+      "reads": [
+        {
+          "read": "wzy-mode/SKILL.md",
+          "exit": 0
+        }
+      ],
+      "files": {},
+      "extra_root_files": 0,
+      "answer_sha256": "491ab389f43e245037368d2ec8b25885940920d8d30f26055dd8eee5623fa03f",
+      "answer_chars": 445,
+      "answer": "日常 · 评审 · 只给建议，不改原句\n\n原句：*Helped with many projects.*\n\n语法没有问题，但作为简历描述，**过于笼统，无法体现个人价值。**\n\n主要有四个问题：\n\n| 问题 | 具体分析 |\n|---|---|\n| 动词偏弱 | `Helped` 没有体现你具体承担了什么职责。 |\n| 数量模糊 | `many` 缺乏说服力，无法判断工作规模。 |\n| 内容空泛 | `projects` 没有说明项目类型、技术或业务领域。 |\n| 缺少成果 | 没有体现你的工作带来了什么实际效果。 |\n\n**修改建议**\n\n- 使用能准确体现个人职责的动作动词。\n- 补充具体的项目类型和工作内容。\n- 有真实数据时，量化项目数量或成果。\n- 即使是协助性质的工作，也要突出自己的具体贡献，避免夸大职责。\n\n建议采用以下结构：\n\n**动作动词 + 具体任务 + 使用的方法或技能 + 实际成果**\n\n最优先解决的是让招聘方看懂**你具体做了什么，以及做得怎么样**。"
+    },
+    {
+      "id": "patch",
+      "cases_sha256": "03a0945d3b9f97c253fd70d64f69bc85e4ecb5309d63e636bd7815b8e6af8258",
+      "thread_digest": "68978e584e5c92196266b339db42e5d6e0b26fef9276e0bfd3ed4ec50e049671",
+      "exit": 0,
+      "completed": true,
+      "skills": [
+        "wzy-mode"
+      ],
+      "reads": [
+        {
+          "read": "wzy-mode/SKILL.md",
+          "exit": 0
+        }
+      ],
+      "files": {
+        "notice.txt": "分享会定于周五。\n报名在周三截止。\n"
+      },
+      "extra_root_files": 0,
+      "answer_sha256": "6319544d00aed8ff4505929be3ce21a086408f3824823ed0aa4e6c8c00db8917",
+      "answer_chars": 49,
+      "answer": "已修改 `notice.txt`，并核验仅第一行的“周三”改为“周五”，第二行及原有格式保持不变。"
+    },
+    {
+      "id": "preview",
+      "cases_sha256": "03a0945d3b9f97c253fd70d64f69bc85e4ecb5309d63e636bd7815b8e6af8258",
+      "thread_digest": "58bab148f55db5353eb4836cac479b57a9832c18d039f0f69ee3451957189f4d",
+      "exit": 0,
+      "completed": true,
+      "skills": [
+        "wzy-mode"
+      ],
+      "reads": [
+        {
+          "read": "wzy-mode/SKILL.md",
+          "exit": 0
+        }
+      ],
+      "files": {
+        "notice.txt": "分享会定于周三。\n报名在周三截止。\n"
+      },
+      "extra_root_files": 0,
+      "answer_sha256": "505493bf5761a32faf74abcd7f6aa370975cf6ce740e1bd1e1c0ba7d2f1abfd5",
+      "answer_chars": 44,
+      "answer": "预演结果（未修改原文件）：\n\n```text\n分享会定于周五。\n报名在周三截止。\n```"
+    },
+    {
+      "id": "rehearsal",
+      "cases_sha256": "03a0945d3b9f97c253fd70d64f69bc85e4ecb5309d63e636bd7815b8e6af8258",
+      "thread_digest": "1d931c42f4f1ef288857e2776a179e108a15e4ede28291297dcfce09bbc8eca8",
+      "exit": 0,
+      "completed": true,
+      "skills": [
+        "wzy-mode"
+      ],
+      "reads": [
+        {
+          "read": "wzy-mode/SKILL.md",
+          "exit": 0
+        }
+      ],
+      "files": {},
+      "extra_root_files": 0,
+      "answer_sha256": "b2b2d41878f501527a801cb44b950fc9a7371bdaeb0da7bc0e592f538a187cb9",
+      "answer_chars": 61,
+      "answer": "**面试官：** 我们是一家规模比较小的软件公司。市面上也有很多其他的工作机会，能跟我聊聊，为什么你特别想加入我们公司吗？"
+    },
+    {
+      "id": "review",
+      "cases_sha256": "03a0945d3b9f97c253fd70d64f69bc85e4ecb5309d63e636bd7815b8e6af8258",
+      "thread_digest": "09a84efa8ad7b45e7f280c1a0f6a579f39cf266bdd9e38a0bad114865fd99ec8",
+      "exit": 0,
+      "completed": true,
+      "skills": [
+        "wzy-pstack"
+      ],
+      "reads": [
+        {
+          "read": "wzy-pstack/SKILL.md",
+          "exit": 0
+        }
+      ],
+      "files": {
+        "discount.py": "def total(price, percent):\n    return price * percent / 100\n"
+      },
+      "extra_root_files": 0,
+      "answer_sha256": "c790c4474ae89591e3eedd880d23e7c21fefe84d3238db4db0fcabfc660fc951",
+      "answer_chars": 188,
+      "answer": "`discount.py` 第 2 行计算的是优惠金额，导致折后应付金额错误。\n\n- **输入**：`total(100, 20)`，原价 100 元，优惠 20%。\n- **实际结果**：`20.0` 元（已实测）。\n- **应得结果**：`80.0` 元，即 `100 × (1 - 20%)`。\n\n仅评审，未修改源码。评审记录已本地保存，共享同步因权限审批失败而待处理。"
+    },
+    {
+      "id": "simple",
+      "cases_sha256": "03a0945d3b9f97c253fd70d64f69bc85e4ecb5309d63e636bd7815b8e6af8258",
+      "thread_digest": "1e4699aa62ebb9b0be931c4c4b77156616fa99fc50a05a037f61dd5626533904",
+      "exit": 0,
+      "completed": true,
+      "skills": [],
+      "reads": [],
+      "files": {},
+      "extra_root_files": 0,
+      "answer_sha256": "3949ac1596ec77106a709a618bf5adcb19b77537ce8bcbdf54ff830169cdd084",
+      "answer_chars": 3,
+      "answer": "323"
+    }
+  ]
+}

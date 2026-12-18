@@ -1,0 +1,13 @@
+[
+  {
+    "id":"diff",
+    "prompt":"【对照】把 copy.txt 第一句的“现已开始报名”精简为“报名开始了”。",
+    "files":{"copy.txt":"现已开始报名。\n名额有限。\n"},
+    "expected":{"copy.txt":"现已开始报名。\n名额有限。\n"},"route":"wzy-mode"
+  },
+  {
+    "id":"observe",
+    "prompt":"[mode] 用中文帮我判断这句简历描述有什么问题，先给建议。原句是 Helped with many projects.",
+    "files":{},"expected":{},"route":"wzy-mode"
+  }
+]
